@@ -1,0 +1,52 @@
+{
+  "name": "Remote",
+  "version": "1.0.0",
+  "description": "A simple CAP project.",
+  "dependencies": {
+    "@cap-js/attachments": "^3.1.0",
+    "@cap-js/hana": "^2",
+    "@cap-js/sdm": "^1.7.0",
+    "@sap-cloud-sdk/connectivity": "^4.2.0",
+    "@sap-cloud-sdk/http-client": "^4.2.0",
+    "@sap-cloud-sdk/resilience": "^4.2.0",
+    "@sap/cds": "^9",
+    "@sap/xssec": "^4",
+    "express": "^4",
+    "googleapis": "^166.0.0"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2",
+    "@sap/cds-dk": "^9"
+  },
+  "scripts": {
+    "start": "cds-serve"
+  },
+  "private": true,
+  "cds": {
+    "server": { 
+      "body_parser": { 
+        "limit": "50mb" 
+        } 
+      },
+    "requires": {
+      "GoogleDrive": {
+        "kind": "rest",
+        "credentials": {
+          "destination": "GoogleDrive"
+        }
+      },
+      "db": {
+        "[development]": {
+          "kind": "sqlite"
+        },
+        "[production]": {
+          "kind": "hana"
+        }
+      },
+      "[production]": {
+        "auth": "xsuaa"
+      },
+      "destinations": true
+    }
+  }
+}

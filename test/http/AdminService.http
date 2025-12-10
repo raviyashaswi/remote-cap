@@ -1,0 +1,280 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+
+### Remote
+# @name Remote_GET
+GET {{server}}/admin/Remote
+Authorization: Basic {{username}}:{{password}}
+
+
+### Remote
+# @name Remote_POST
+POST {{server}}/admin/Remote
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "23408637-6c4c-45a4-a4f2-aafb70bf6265",
+  "remoteDoc": {
+    "name": "name-23408637",
+    "id": "id-23408637",
+    "link": "link-23408637"
+  },
+  "destination": 1,
+  "fromDate": "2022-10-22",
+  "toDate": "2007-12-03",
+  "days": 27,
+  "hours": 65,
+  "remarks": "remarks-23408637",
+  "status": 0,
+  "createdAt": "2017-04-10T00:00:00.000Z",
+  "createdBy": "createdBy.dxq7x@example.com",
+  "modifiedAt": "2010-05-01T00:00:00.000Z",
+  "modifiedBy": "modifiedBy.dxq7x@example.net"
+}
+
+
+### Remote
+# @name Remote_PATCH
+PATCH {{server}}/admin/Remote/23408637-6c4c-45a4-a4f2-aafb70bf6265
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "23408637-6c4c-45a4-a4f2-aafb70bf6265",
+  "remoteDoc": {
+    "name": "name-23408637",
+    "id": "id-23408637",
+    "link": "link-23408637"
+  },
+  "destination": 1,
+  "fromDate": "2022-10-22",
+  "toDate": "2007-12-03",
+  "days": 27,
+  "hours": 65,
+  "remarks": "remarks-23408637",
+  "status": 0,
+  "createdAt": "2017-04-10T00:00:00.000Z",
+  "createdBy": "createdBy.dxq7x@example.com",
+  "modifiedAt": "2010-05-01T00:00:00.000Z",
+  "modifiedBy": "modifiedBy.dxq7x@example.net"
+}
+
+
+### Remote
+# @name Remote_DELETE
+DELETE {{server}}/admin/Remote/23408637-6c4c-45a4-a4f2-aafb70bf6265
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Employees
+# @name Employees_GET
+GET {{server}}/admin/Employees
+Authorization: Basic {{username}}:{{password}}
+
+
+### Employees
+# @name Employees_POST
+POST {{server}}/admin/Employees
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "name": "name-514089"
+}
+
+
+### Employees
+# @name Employees_PATCH
+PATCH {{server}}/admin/Employees/514089
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": 514089,
+  "name": "name-514089",
+  "role": {
+    "rID": 10059280
+  },
+  "remote": [
+    {
+      "ID": "23408637-6c4c-45a4-a4f2-aafb70bf6265",
+      "remoteDoc": {
+        "name": "name-23408637",
+        "id": "id-23408637",
+        "link": "link-23408637"
+      },
+      "destination": 1,
+      "fromDate": "2022-10-22",
+      "toDate": "2007-12-03",
+      "days": 27,
+      "hours": 65,
+      "remarks": "remarks-23408637",
+      "status": 0,
+      "createdAt": "2017-04-10T00:00:00.000Z",
+      "createdBy": "createdBy.dxq7x@example.com",
+      "modifiedAt": "2010-05-01T00:00:00.000Z",
+      "modifiedBy": "modifiedBy.dxq7x@example.net"
+    },
+    {
+      "ID": "23408638-2df8-4ba6-a69c-5bd0203a517e",
+      "remoteDoc": {
+        "name": "name-23408638",
+        "id": "id-23408638",
+        "link": "link-23408638"
+      },
+      "destination": 1,
+      "fromDate": "2023-03-31",
+      "toDate": "2015-10-10",
+      "days": 10,
+      "hours": 71,
+      "remarks": "remarks-23408638",
+      "status": 0,
+      "createdAt": "2007-02-19T00:00:00.000Z",
+      "createdBy": "createdBy.dxq7y@example.com",
+      "modifiedAt": "2022-09-10T00:00:00.000Z",
+      "modifiedBy": "modifiedBy.dxq7y@example.org"
+    }
+  ],
+  "allocation": [
+    {
+      "ID": "23488212-2fb1-4692-a48c-e777330da3a1",
+      "uDays": 35.73,
+      "uHours": 54,
+      "rDays": 40.24,
+      "rHours": 33
+    }
+  ],
+  "email": "email-514089"
+}
+
+
+### Employees
+# @name Employees_DELETE
+DELETE {{server}}/admin/Employees/514089
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Roles
+# @name Roles_GET
+GET {{server}}/admin/Roles
+Authorization: Basic {{username}}:{{password}}
+
+
+### Roles
+# @name Roles_POST
+POST {{server}}/admin/Roles
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "rID": 10059280,
+  "rName": "rName-10059280",
+  "tDays": 11,
+  "tHours": 70
+}
+
+
+### Roles
+# @name Roles_PATCH
+PATCH {{server}}/admin/Roles/10059280
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "rID": 10059280,
+  "rName": "rName-10059280",
+  "tDays": 11,
+  "tHours": 70
+}
+
+
+### Roles
+# @name Roles_DELETE
+DELETE {{server}}/admin/Roles/10059280
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Allocation
+# @name Allocation_GET
+GET {{server}}/admin/Allocation
+Authorization: Basic {{username}}:{{password}}
+
+
+### Allocation
+# @name Allocation_POST
+POST {{server}}/admin/Allocation
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "23488212-2fb1-4692-a48c-e777330da3a1",
+  "uDays": 35.73,
+  "uHours": 54,
+  "rDays": 40.24,
+  "rHours": 33
+}
+
+
+### Allocation
+# @name Allocation_PATCH
+PATCH {{server}}/admin/Allocation/23488212-2fb1-4692-a48c-e777330da3a1
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "23488212-2fb1-4692-a48c-e777330da3a1",
+  "uDays": 35.73,
+  "uHours": 54,
+  "rDays": 40.24,
+  "rHours": 33
+}
+
+
+### Allocation
+# @name Allocation_DELETE
+DELETE {{server}}/admin/Allocation/23488212-2fb1-4692-a48c-e777330da3a1
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Holiday
+# @name Holiday_GET
+GET {{server}}/admin/Holiday
+Authorization: Basic {{username}}:{{password}}
+
+
+### Holiday
+# @name Holiday_POST
+POST {{server}}/admin/Holiday
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "date": "2009-02-16",
+  "day": "day-3398208"
+}
+
+
+### Holiday
+# @name Holiday_PATCH
+PATCH {{server}}/admin/Holiday/2009-02-16
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "date": "2009-02-16",
+  "day": "day-3398208"
+}
+
+
+### Holiday
+# @name Holiday_DELETE
+DELETE {{server}}/admin/Holiday/2009-02-16
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}

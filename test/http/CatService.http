@@ -1,0 +1,354 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+
+### Remote
+# @name Remote_GET
+GET {{server}}/cat/Remote
+Authorization: Basic {{username}}:{{password}}
+
+
+### Remote
+# @name Remote_POST
+POST {{server}}/cat/Remote
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "cea03154-2a3d-4fca-90a1-fd9f078a9ef8",
+  "destination": 2,
+  "fromDate": "2012-05-23",
+  "toDate": "2001-09-29",
+  "days": 31,
+  "hours": 45,
+  "remarks": "remarks-16349220",
+  "status": 1,
+  "createdAt": "2023-01-29T00:00:00.000Z",
+  "createdBy": "createdBy.9qf50@example.net",
+  "modifiedAt": "2008-07-03T00:00:00.000Z",
+  "modifiedBy": "modifiedBy.9qf50@example.net"
+}
+
+
+### Remote
+# @name Remote_PATCH
+PATCH {{server}}/cat/Remote/16349220-0f89-4ce1-8d11-c6e918b5f29f
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "16349220-0f89-4ce1-8d11-c6e918b5f29f",
+  "remoteDoc": {
+    "name": "name-16349220",
+    "id": "id-16349220",
+    "link": "link-16349220"
+  },
+  "destination": 2,
+  "fromDate": "2012-05-23",
+  "toDate": "2001-09-29",
+  "days": 31,
+  "hours": 45,
+  "remarks": "remarks-16349220",
+  "status": 1,
+  "createdAt": "2023-01-29T00:00:00.000Z",
+  "createdBy": "createdBy.9qf50@example.net",
+  "modifiedAt": "2008-07-03T00:00:00.000Z",
+  "modifiedBy": "modifiedBy.9qf50@example.net"
+}
+
+
+### Remote
+# @name Remote_DELETE
+DELETE {{server}}/cat/Remote/cea03154-2a3d-4fca-90a1-fd9f078a9ef8
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Employees
+# @name Employees_GET
+GET {{server}}/cat/Employees
+Authorization: Basic {{username}}:{{password}}
+
+
+### Employees
+# @name Employees_POST
+POST {{server}}/cat/Employees
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": 26804888,
+  "name": "name-26804888",
+  "role": {
+    "rID": 8847188
+  },
+  "remote": [
+    {
+      "ID": "16349220-0f89-4ce1-8d11-c6e918b5f29f",
+      "remoteDoc": {
+        "name": "name-16349220",
+        "id": "id-16349220",
+        "link": "link-16349220"
+      },
+      "destination": 2,
+      "fromDate": "2012-05-23",
+      "toDate": "2001-09-29",
+      "days": 31,
+      "hours": 45,
+      "remarks": "remarks-16349220",
+      "status": 1,
+      "createdAt": "2023-01-29T00:00:00.000Z",
+      "createdBy": "createdBy.9qf50@example.net",
+      "modifiedAt": "2008-07-03T00:00:00.000Z",
+      "modifiedBy": "modifiedBy.9qf50@example.net"
+    },
+    {
+      "ID": "16349221-6bda-4623-97be-8763868c41c3",
+      "remoteDoc": {
+        "name": "name-16349221",
+        "id": "id-16349221",
+        "link": "link-16349221"
+      },
+      "destination": 2,
+      "fromDate": "2015-10-06",
+      "toDate": "2006-04-20",
+      "days": 86,
+      "hours": 13,
+      "remarks": "remarks-16349221",
+      "status": -1,
+      "createdAt": "2022-10-09T00:00:00.000Z",
+      "createdBy": "createdBy.9qf51@example.net",
+      "modifiedAt": "2002-07-13T00:00:00.000Z",
+      "modifiedBy": "modifiedBy.9qf51@example.com"
+    }
+  ],
+  "allocation": [
+    {
+      "ID": "74259148-3afc-43c8-bfdf-920046ee6f9e",
+      "uDays": 25.85,
+      "uHours": 76,
+      "rDays": 77.19,
+      "rHours": 1
+    }
+  ],
+  "email": "email-26804888"
+}
+
+
+### Employees
+# @name Employees_PATCH
+PATCH {{server}}/cat/Employees/26804888
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": 26804888,
+  "name": "name-26804888",
+  "role": {
+    "rID": 8847188
+  },
+  "remote": [
+    {
+      "ID": "16349220-0f89-4ce1-8d11-c6e918b5f29f",
+      "remoteDoc": {
+        "name": "name-16349220",
+        "id": "id-16349220",
+        "link": "link-16349220"
+      },
+      "destination": 2,
+      "fromDate": "2012-05-23",
+      "toDate": "2001-09-29",
+      "days": 31,
+      "hours": 45,
+      "remarks": "remarks-16349220",
+      "status": 1,
+      "createdAt": "2023-01-29T00:00:00.000Z",
+      "createdBy": "createdBy.9qf50@example.net",
+      "modifiedAt": "2008-07-03T00:00:00.000Z",
+      "modifiedBy": "modifiedBy.9qf50@example.net"
+    },
+    {
+      "ID": "16349221-6bda-4623-97be-8763868c41c3",
+      "remoteDoc": {
+        "name": "name-16349221",
+        "id": "id-16349221",
+        "link": "link-16349221"
+      },
+      "destination": 2,
+      "fromDate": "2015-10-06",
+      "toDate": "2006-04-20",
+      "days": 86,
+      "hours": 13,
+      "remarks": "remarks-16349221",
+      "status": -1,
+      "createdAt": "2022-10-09T00:00:00.000Z",
+      "createdBy": "createdBy.9qf51@example.net",
+      "modifiedAt": "2002-07-13T00:00:00.000Z",
+      "modifiedBy": "modifiedBy.9qf51@example.com"
+    }
+  ],
+  "allocation": [
+    {
+      "ID": "74259148-3afc-43c8-bfdf-920046ee6f9e",
+      "uDays": 25.85,
+      "uHours": 76,
+      "rDays": 77.19,
+      "rHours": 1
+    }
+  ],
+  "email": "email-26804888"
+}
+
+
+### Employees
+# @name Employees_DELETE
+DELETE {{server}}/cat/Employees/26804888
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Roles
+# @name Roles_GET
+GET {{server}}/cat/Roles
+Authorization: Basic {{username}}:{{password}}
+
+
+### Roles
+# @name Roles_POST
+POST {{server}}/cat/Roles
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "rID": 8847188,
+  "rName": "rName-8847188",
+  "tDays": 90,
+  "tHours": 52
+}
+
+
+### Roles
+# @name Roles_PATCH
+PATCH {{server}}/cat/Roles/8847188
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "rID": 8847188,
+  "rName": "rName-8847188",
+  "tDays": 90,
+  "tHours": 52
+}
+
+
+### Roles
+# @name Roles_DELETE
+DELETE {{server}}/cat/Roles/8847188
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Allocation
+# @name Allocation_GET
+GET {{server}}/cat/Allocation
+Authorization: Basic {{username}}:{{password}}
+
+
+### Allocation
+# @name Allocation_POST
+POST {{server}}/cat/Allocation
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "74259148-3afc-43c8-bfdf-920046ee6f9e",
+  "uDays": 25.85,
+  "uHours": 76,
+  "rDays": 77.19,
+  "rHours": 1
+}
+
+
+### Allocation
+# @name Allocation_PATCH
+PATCH {{server}}/cat/Allocation/74259148-3afc-43c8-bfdf-920046ee6f9e
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "74259148-3afc-43c8-bfdf-920046ee6f9e",
+  "uDays": 25.85,
+  "uHours": 76,
+  "rDays": 77.19,
+  "rHours": 1
+}
+
+
+### Allocation
+# @name Allocation_DELETE
+DELETE {{server}}/cat/Allocation/74259148-3afc-43c8-bfdf-920046ee6f9e
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Holiday
+# @name Holiday_GET
+GET {{server}}/cat/Holiday
+Authorization: Basic {{username}}:{{password}}
+
+
+### Holiday
+# @name Holiday_POST
+POST {{server}}/cat/Holiday
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "date": "2014-08-15",
+  "day": "day-6615648"
+}
+
+
+### Holiday
+# @name Holiday_PATCH
+PATCH {{server}}/cat/Holiday/2014-08-15
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "date": "2014-08-15",
+  "day": "day-6615648"
+}
+
+
+### Holiday
+# @name Holiday_DELETE
+DELETE {{server}}/cat/Holiday/2014-08-15
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### uploadToGoogle
+# @name uploadToGoogle_POST
+POST {{server}}/cat/uploadToGoogle
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "rid": "82382121-5416-4608-b102-6b5e46f489c6",
+  "fileName": "fileName-8238212",
+  "content": null
+}
+
+
+### deleteFile
+# @name deleteFile_POST
+POST {{server}}/cat/deleteFileAction
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "rid": "cea03154-2a3d-4fca-90a1-fd9f078a9ef8",
+  "id": "1QWIJUFLQc8oCGvbE_U2Ccl1ARO8R4z3r"
+}
